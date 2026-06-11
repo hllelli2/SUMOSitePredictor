@@ -1,6 +1,18 @@
-# PythonProjectTemplate
-Template for Python projects
+# SUMO Site Predictor
 
+
+## TODO:
+
+1. Extracts protein sequence from PDB / mmCIF file
+2. Calls numerical feature calculators (python libraries) from protein sequence
+3. Calls dssp to get secondary structure coordinates from pdb file, and calculate distance of lysines from sheets and helices
+4. Calls metapredict3
+5. Runs Random Forest model (python) from features from above tools to output prediction of SUMOylation status for each lysine
+6. Solvent accesibilty score calculator?
+
+## What I need 
+
+Scripts from Shireen to get started on this.
 
 ### Development setup
 
@@ -47,8 +59,6 @@ This command will run various code quality and formatting tools to ensure your c
 ```
 
 This command will install the pre-commit hooks defined in the `.pre-commit-config.yaml` file. This helps maintain code quality by running checks before each commit.
-
-That's it! You now have a fully set up development environment for your Python project. You can start coding, and the tools will help you maintain code quality and consistency. When you want to run Python scripts, please use:
 
 ```bash
 uv run python ./path/to/myscript.py
